@@ -1,0 +1,51 @@
+id,name,age,department,score
+1,Kavya,25,Marketing,90
+2,Rohit,21,Marketing,100
+3,Sonia,23,Analytics,92
+4,Nikhil,24,Analytics,92
+5,Nikhil,22,Data Science,89
+6,Isha,21,Marketing,96
+7,Praveen,25,Finance,78
+8,Sneha,22,Analytics,74
+9,Karan,24,Finance,97
+10,Amit,24,Analytics,91
+11,Praveen,21,Finance,78
+12,Ananya,21,Analytics,85
+13,Rohit,25,Finance,78
+14,Sonia,22,Analytics,90
+15,Kavya,23,Marketing,79
+16,Pooja,23,Analytics,76
+17,Arjun,21,Data Science,75
+18,Aditya,24,Marketing,95
+19,Karan,21,Data Science,79
+20,Rahul,25,Finance,76
+21,Nikhil,22,Analytics,79
+22,Sonia,23,Data Science,89
+23,Sneha,24,Engineering,89
+24,Sonia,23,Engineering,77
+25,Simran,23,Data Science,97
+26,Praveen,24,Data Science,73
+27,Karan,22,Marketing,71
+28,Amit,23,Marketing,99
+29,Vikram,23,Marketing,82
+30,Amit,24,Analytics,99
+31,Riya,23,Finance,87
+32,Karan,22,Data Science,72
+33,Amit,25,Analytics,80
+34,Vikram,24,Finance,99
+35,Aditya,21,Finance,85
+36,Amit,25,Analytics,79
+37,Karan,21,Analytics,82
+38,Isha,22,Data Science,96
+39,Kavya,22,Finance,76
+40,Rahul,25,Engineering,83
+41,Sneha,21,Engineering,100
+42,Praveen,25,Engineering,74
+43,Rohit,22,Marketing,91
+44,Ananya,21,Engineering,75
+45,Sonia,23,Finance,98
+46,Riya,23,Marketing,76
+47,Vikram,22,Data Science,100
+48,Sameer,22,Finance,95
+49,Meera,25,Data Science,78
+50,Aditya,22,Analytics,72
